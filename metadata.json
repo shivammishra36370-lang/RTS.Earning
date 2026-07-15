@@ -1,0 +1,6 @@
+{
+  "name": "RTS.Earning",
+  "description": "A professional earning application named RTS.Earning, featuring ad watching with completion tracking, task completion module, captcha typing portal, real-time wallet, UPI withdrawal requests, and an integrated real-time Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
